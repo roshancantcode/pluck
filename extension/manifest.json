@@ -1,0 +1,44 @@
+{
+  "manifest_version": 3,
+  "name": "Pluck",
+  "version": "1.0.0",
+  "description": "Save the video you are watching as MP4 or MP3.",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEArPn/zdTgcB8ChFLSD0AF8eCraQ9kXwSa04AdObHJKrvYkgrEh862vuH+EDvsQq2RV6tIjW429uugn63n9Vhq6qK0otwNjU5LGMC2mHIY4BRd745LTW+Ci1mLaGpPUF6Vdy70i/DbTd5Lr5W5CvHwQ7vBigVwjVlFlQp9v3fcz82B1plzfw3RQeZCPcNHG7Fml9DLygWuCX40VZwehbZG3uRoGnExW9Zezp9CEpA36d7/2NFnnRHDNtTATpQD+/TKITUwHHPyKqo6Uj6+3x69OumrHrV/ig+5LxSMczj89PqpsyU9hgpwcIObL6eGjsRlSHJ0n9QI/liRkdcfzyWEaQIDAQAB",
+  "minimum_chrome_version": "116",
+  "icons": {
+    "16": "icons/16.png",
+    "48": "icons/48.png",
+    "128": "icons/128.png"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/16.png",
+      "48": "icons/48.png",
+      "128": "icons/128.png"
+    },
+    "default_title": "Pluck"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "nativeMessaging",
+    "storage",
+    "cookies"
+  ],
+  "host_permissions": [
+    "*://*.youtube.com/*",
+    "*://*.instagram.com/*",
+    "*://*.tiktok.com/*"
+  ],
+  "commands": {
+    "_execute_action": {
+      "suggested_key": {
+        "default": "Alt+Shift+D"
+      }
+    }
+  }
+}

@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Pluck</title>
+<link rel="stylesheet" href="popup.css">
+</head>
+<body>
+<header>
+  <svg class="mark" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 2.5h10L8 10zM3 12h10v1.8H3z"/></svg>
+  <h1>Pluck</h1>
+  <button id="update" class="mono quiet" type="button" title="Update yt-dlp" hidden></button>
+</header>
+
+<main>
+  <section id="setup" class="note" hidden>
+    <strong>Helper not connected</strong>
+    <p>Run <code>install.ps1</code> from the Pluck folder, then open this again.</p>
+    <p id="setup-error" class="mono"></p>
+  </section>
+
+  <section id="media" aria-live="polite">
+    <div id="thumb"></div>
+    <div class="info">
+      <p id="title">Looking for media</p>
+      <p class="mono meta"><span id="tag" class="tag" hidden></span><span id="duration"></span></p>
+    </div>
+  </section>
+
+  <form id="form">
+    <fieldset class="seg">
+      <legend class="sr">Format</legend>
+      <label><input type="radio" name="kind" value="mp4" checked><span>MP4</span></label>
+      <label><input type="radio" name="kind" value="mp3"><span>MP3</span></label>
+    </fieldset>
+    <fieldset class="chips mono" id="quality"><legend class="sr">Quality</legend></fieldset>
+    <button id="go" type="submit" disabled>Download</button>
+    <label class="switch" title="Sends this site's cookies to the helper on your PC, only if the site refuses without them">
+      <span>Use my login if the site asks</span>
+      <input type="checkbox" id="login" role="switch">
+    </label>
+  </form>
+
+  <ul id="jobs" aria-label="Downloads"></ul>
+</main>
+<script src="popup.js"></script>
+</body>
+</html>
