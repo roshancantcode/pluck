@@ -2,3 +2,7 @@
 host/config.json
 host/host.bat
 host/com.pluck.host.json
+
+# Made by "Pack extension". The .pem is a private signing key: never publish it
+*.pem
+*.crx
