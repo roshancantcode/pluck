@@ -113,3 +113,5 @@ Run the checks with `node test.js`.
 
 Download only what you own or have permission to save. Most sites restrict downloading in their terms.
 Pluck is not affiliated with YouTube, Instagram or TikTok.
+
+# Roshan Randi
